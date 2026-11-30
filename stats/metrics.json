@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-23T17:34:01Z",
+ "generated_at": "2026-11-30T18:35:15Z",
  "github": {
   "ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin": {
    "archived": false,
    "has_discussions": false,
    "pushed_at": "2026-11-21",
-   "stars": 50
+   "stars": 67
   },
   "ColinGPT9/clips-kitty-autopilot": {
    "archived": false,
@@ -16,14 +16,14 @@
   "ColinGPT9/clips-kitty-editor": {
    "archived": false,
    "has_discussions": false,
-   "pushed_at": "2026-11-23",
+   "pushed_at": "2026-11-26",
    "stars": 0
   },
   "ColinGPT9/clips-kitty-gameday": {
    "archived": false,
    "has_discussions": false,
    "pushed_at": "2026-11-04",
-   "stars": 3
+   "stars": 4
   },
   "ColinGPT9/clips-kitty-nebius-basketball": {
    "archived": false,
@@ -39,10 +39,10 @@
   },
   "ColinGPT9/clips-studio": {
    "archived": false,
-   "discussions": 4,
+   "discussions": 5,
    "has_discussions": true,
-   "pushed_at": "2026-11-23",
-   "stars": 621
+   "pushed_at": "2026-11-30",
+   "stars": 774
   }
  },
  "huggingface": {},
