@@ -43,11 +43,11 @@ The numbers measure different things and are never added together: Clips Kitty i
 
 _Complete applications that use the Clips Kitty API or SDK, or are built from its code._
 
-- [Clips Kitty Autopilot](https://github.com/ColinGPT9/clips-kitty-autopilot) - A self-hosted web app that watches a Twitch channel's viewer-made clips, makes the ones that reach your view target into whole vertical clips, and schedules them to your social accounts after you approve. Started from Clips Kitty's code; you bring your own keys. `AGPL-3.0-or-later` · ✓ Official · local or cloud · needs technical setup (command line or Python) · ★ 0 on GitHub
+- [Clips Kitty Autopilot](https://github.com/ColinGPT9/clips-kitty-autopilot) - A self-hosted web app that watches a Twitch channel's viewer-made clips, makes the ones that reach your view target into whole vertical clips, and schedules them to your social accounts after you approve. Started from Clips Kitty's code; you bring your own keys. `Apache-2.0` · ✓ Official · local or cloud · needs technical setup (command line or Python) · ★ 0 on GitHub
 - [Clips Kitty Basketball with NVIDIA Nemotron](https://github.com/ColinGPT9/clips-kitty-nebius-basketball) - An edition of Clips Kitty whose Sports > Basketball pipeline uses NVIDIA Nemotron on Nebius Token Factory, on your own key, to pick the plays and write the titles. One NBA game cost under a cent. Built for the Nebius x NVIDIA Global AI Hackathon. `AGPL-3.0-or-later` · ✓ Official · local or cloud · needs technical setup (command line or Python) · ★ 3 on GitHub
 - [Clips Kitty Editor](https://github.com/ColinGPT9/clips-kitty-editor) - The video editor inside Clips Kitty's Editor page. Open a clip, then cut it on a timeline with captions, text, keyframes and effects, and export it back to your Library. Not in a released Clips Kitty yet. `AGPL-3.0-or-later` · ✓ Official · runs locally · needs technical setup (command line or Python) · ★ 0 on GitHub  
   Licence note: A modified build of Concat by jub0t, renamed as Concat's trademark policy asks. Concat's licence and notices are kept. Not made or endorsed by Concat's authors.
-- [Clips Kitty Game Day](https://github.com/ColinGPT9/clips-kitty-gameday) - Turns a basketball game into vertical clips with Meta's models (Muse Voice Transcribe, Muse Spark and SAM 3.1), and asks on your phone before posting to Instagram and Facebook. An edition of Clips Kitty, built for the Meta Global AI Developer Hackathon. `AGPL-3.0-or-later` · ✓ Official · local or cloud · needs technical setup (command line or Python) · ★ 4 on GitHub
+- [Clips Kitty Game Day](https://github.com/ColinGPT9/clips-kitty-gameday) - Turns a basketball game into vertical clips with Meta's models (Muse Voice Transcribe, Muse Spark and SAM 3.1), and asks on your phone before posting to Instagram and Facebook. An edition of Clips Kitty, built for the Meta Global AI Developer Hackathon. `Apache-2.0` · ✓ Official · local or cloud · needs technical setup (command line or Python) · ★ 4 on GitHub
 
 ## Pipelines
 
@@ -71,7 +71,7 @@ _Pipelines for any kind of video._
 
 ### AI assistants
 
-- [Clips Kitty MCP server and agent skill](https://github.com/ColinGPT9/clips-studio#ask-an-ai-agent-to-do-it) - Lets Claude, Cursor or any MCP client make clips from a link or a file, follow the job and read back the clips, through Clips Kitty's local API. Its tools can also post clips through the accounts connected in Clips Kitty. Ships with Clips Kitty. `AGPL-3.0-or-later` · ✓ Official · runs locally · ★ 774 on GitHub
+- [Clips Kitty MCP server and agent skill](https://github.com/ColinGPT9/clips-studio#ask-an-ai-agent-to-do-it) - Lets Claude, Cursor or any MCP client make clips from a link or a file, follow the job and read back the clips, through Clips Kitty's local API. Its tools can also post clips through the accounts connected in Clips Kitty. Ships with Clips Kitty. `Apache-2.0` · ✓ Official · runs locally · ★ 774 on GitHub
 
 ## Tools
 

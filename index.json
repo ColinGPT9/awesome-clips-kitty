@@ -10,7 +10,7 @@
    "description": "A self-hosted web app that watches a Twitch channel's viewer-made clips, makes the ones that reach your view target into whole vertical clips, and schedules them to your social accounts after you approve. Started from Clips Kitty's code; you bring your own keys.",
    "id": "apps/clips-kitty-autopilot",
    "kind": "app",
-   "license": "AGPL-3.0-or-later",
+   "license": "Apache-2.0",
    "metrics": {
     "github": {
      "archived": false,
@@ -93,7 +93,7 @@
    "description": "Turns a basketball game into vertical clips with Meta's models (Muse Voice Transcribe, Muse Spark and SAM 3.1), and asks on your phone before posting to Instagram and Facebook. An edition of Clips Kitty, built for the Meta Global AI Developer Hackathon.",
    "id": "apps/clips-kitty-gameday",
    "kind": "app",
-   "license": "AGPL-3.0-or-later",
+   "license": "Apache-2.0",
    "metrics": {
     "github": {
      "archived": false,
@@ -185,7 +185,7 @@
    "discussions_url": "https://github.com/ColinGPT9/clips-studio/discussions",
    "id": "integrations/clips-kitty-mcp-server",
    "kind": "integration",
-   "license": "AGPL-3.0-or-later",
+   "license": "Apache-2.0",
    "metrics": {
     "github": {
      "archived": false,
