@@ -3,7 +3,7 @@ description: A self-hosted web app that watches a Twitch channel's viewer-made c
 section: built-with
 relationship: built-with
 uses: code
-license: AGPL-3.0-or-later
+license: Apache-2.0
 source:
   github: https://github.com/ColinGPT9/clips-kitty-autopilot
 platforms: [windows, macos, linux, web]

@@ -159,7 +159,7 @@ That is all a listing means: **the automated checks passed. Nobody has read the 
 
 - **This catalog** (the list and its data) is [CC0-1.0](LICENSE). By contributing you agree your contribution is CC0 too.
 - **Each project keeps its own licence.** Being listed here changes nothing about it. Its `license` field is shown on every Marketplace card; for a listing it comes from the plugin's manifest.
-- **Clips Kitty** is AGPL-3.0-or-later; **its SDK** is MIT. A plugin may use any licence its author chooses.
+- **Clips Kitty** is Apache-2.0; **its SDK** is MIT. A plugin may use any licence its author chooses.
 - **Building on someone else's project**: an adapter that runs another project as a separate program, or that includes its code, must respect that project's licence (keep its notices, and use a compatible licence if you include its code). Say what it builds on in the manifest's `based_on`, and the Marketplace shows it. Never copy code whose licence doesn't allow it.
 
 ## Labels
