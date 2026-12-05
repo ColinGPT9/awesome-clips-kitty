@@ -3,7 +3,7 @@ description: Turns a basketball game into vertical clips with Meta's models (Mus
 section: built-with
 relationship: built-with
 uses: code
-license: AGPL-3.0-or-later
+license: Apache-2.0
 source:
   github: https://github.com/ColinGPT9/clips-kitty-gameday
 platforms: [windows, macos, linux, web]

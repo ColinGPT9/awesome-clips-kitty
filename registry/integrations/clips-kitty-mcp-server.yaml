@@ -3,7 +3,7 @@ description: Lets Claude, Cursor or any MCP client make clips from a link or a f
 section: ai-assistants
 relationship: built-with
 uses: api
-license: AGPL-3.0-or-later
+license: Apache-2.0
 source:
   github: https://github.com/ColinGPT9/clips-studio
   url: https://github.com/ColinGPT9/clips-studio#ask-an-ai-agent-to-do-it
