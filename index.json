@@ -15,7 +15,7 @@
     "github": {
      "archived": false,
      "has_discussions": false,
-     "pushed_at": "2026-11-02",
+     "pushed_at": "2026-12-05",
      "stars": 0
     }
    },
@@ -59,7 +59,7 @@
     "github": {
      "archived": false,
      "has_discussions": false,
-     "pushed_at": "2026-11-26",
+     "pushed_at": "2026-12-07",
      "stars": 0
     }
    },
@@ -98,7 +98,7 @@
     "github": {
      "archived": false,
      "has_discussions": false,
-     "pushed_at": "2026-11-04",
+     "pushed_at": "2026-12-05",
      "stars": 4
     }
    },
@@ -191,8 +191,8 @@
      "archived": false,
      "discussions": 5,
      "has_discussions": true,
-     "pushed_at": "2026-11-30",
-     "stars": 774
+     "pushed_at": "2026-12-07",
+     "stars": 827
     }
    },
    "name": "Clips Kitty MCP server and agent skill",
@@ -271,8 +271,8 @@
      "archived": false,
      "discussions": 5,
      "has_discussions": true,
-     "pushed_at": "2026-11-30",
-     "stars": 774
+     "pushed_at": "2026-12-07",
+     "stars": 827
     }
    },
    "name": "Clips Kitty SDK for Python",
@@ -299,7 +299,7 @@
   }
  ],
  "format": 1,
- "metrics_at": "2026-11-30",
+ "metrics_at": "2026-12-07",
  "plugins": [
   {
    "added": "2026-10-07",
@@ -339,8 +339,8 @@
      "archived": false,
      "discussions": 5,
      "has_discussions": true,
-     "pushed_at": "2026-11-30",
-     "stars": 774
+     "pushed_at": "2026-12-07",
+     "stars": 827
     }
    },
    "name": "Loud moments, cut on scene changes (example)",
@@ -480,8 +480,8 @@
     "github": {
      "archived": false,
      "has_discussions": false,
-     "pushed_at": "2026-11-21",
-     "stars": 67
+     "pushed_at": "2026-12-05",
+     "stars": 70
     }
    },
    "name": "Grand Theft Auto 6 Clips Kitty Plugin",
