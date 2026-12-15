@@ -59,7 +59,7 @@
     "github": {
      "archived": false,
      "has_discussions": false,
-     "pushed_at": "2026-12-07",
+     "pushed_at": "2026-12-14",
      "stars": 0
     }
    },
@@ -191,8 +191,8 @@
      "archived": false,
      "discussions": 5,
      "has_discussions": true,
-     "pushed_at": "2026-12-07",
-     "stars": 827
+     "pushed_at": "2026-12-14",
+     "stars": 872
     }
    },
    "name": "Clips Kitty MCP server and agent skill",
@@ -271,8 +271,8 @@
      "archived": false,
      "discussions": 5,
      "has_discussions": true,
-     "pushed_at": "2026-12-07",
-     "stars": 827
+     "pushed_at": "2026-12-14",
+     "stars": 872
     }
    },
    "name": "Clips Kitty SDK for Python",
@@ -299,7 +299,7 @@
   }
  ],
  "format": 1,
- "metrics_at": "2026-12-07",
+ "metrics_at": "2026-12-15",
  "plugins": [
   {
    "added": "2026-10-07",
@@ -339,8 +339,8 @@
      "archived": false,
      "discussions": 5,
      "has_discussions": true,
-     "pushed_at": "2026-12-07",
-     "stars": 827
+     "pushed_at": "2026-12-14",
+     "stars": 872
     }
    },
    "name": "Loud moments, cut on scene changes (example)",
@@ -481,7 +481,7 @@
      "archived": false,
      "has_discussions": false,
      "pushed_at": "2026-12-05",
-     "stars": 70
+     "stars": 71
     }
    },
    "name": "Grand Theft Auto 6 Clips Kitty Plugin",

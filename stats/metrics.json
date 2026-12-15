@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T18:40:03Z",
+ "generated_at": "2026-12-15T00:48:56Z",
  "github": {
   "ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin": {
    "archived": false,
    "has_discussions": false,
    "pushed_at": "2026-12-05",
-   "stars": 70
+   "stars": 71
   },
   "ColinGPT9/clips-kitty-autopilot": {
    "archived": false,
@@ -16,7 +16,7 @@
   "ColinGPT9/clips-kitty-editor": {
    "archived": false,
    "has_discussions": false,
-   "pushed_at": "2026-12-07",
+   "pushed_at": "2026-12-14",
    "stars": 0
   },
   "ColinGPT9/clips-kitty-gameday": {
@@ -41,8 +41,8 @@
    "archived": false,
    "discussions": 5,
    "has_discussions": true,
-   "pushed_at": "2026-12-07",
-   "stars": 827
+   "pushed_at": "2026-12-14",
+   "stars": 872
   }
  },
  "huggingface": {},
