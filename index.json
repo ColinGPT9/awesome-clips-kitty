@@ -590,7 +590,7 @@
    },
    "versions": [
     {
-     "commit": "20fa9e761c4343f0cf023f211ae7f4e8ac689f53",
+     "commit": "ec0f26f2a138f5880afb5b142d41002227bbe61a",
      "permissions": [
       "video.read",
       "transcript.read",
@@ -604,7 +604,7 @@
      "version": "0.5.3"
     },
     {
-     "commit": "f1176c632acec146be70b60568e7c7b88abe286d",
+     "commit": "26af1c38a8eda7282c1ff69d8483e64143416d9f",
      "permissions": [
       "video.read",
       "transcript.read",
@@ -619,7 +619,7 @@
      "version": "0.4.1"
     },
     {
-     "commit": "229d53434262305a3c5222b4834b33311eee207f",
+     "commit": "f147d5c8bf870cdb461e86bb5242dbf969251228",
      "permissions": [
       "video.read",
       "transcript.read",
@@ -634,7 +634,7 @@
      "version": "0.3.0"
     },
     {
-     "commit": "0ce46132e7d8b8b34950f9c46953a4ee80448302",
+     "commit": "f05899e0683c6cf5a3e6d91dadbb0cb599b84f62",
      "permissions": [
       "video.read",
       "transcript.read",
