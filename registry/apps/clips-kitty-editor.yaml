@@ -1,5 +1,5 @@
 name: Clips Kitty Editor
-description: The video editor inside Clips Kitty's Editor page. Open a clip, then cut it on a timeline with captions, text, keyframes and effects, and export it back to your Library. Not in a released Clips Kitty yet.
+description: The video editor inside Clips Kitty's Editor page. Open a clip, then cut it on a timeline with captions, text, keyframes and effects, and save it back to your Library. It comes with Clips Kitty since version 3.0.0 and is made only for use inside it, so there is nothing to download separately.
 section: built-with
 relationship: built-with
 uses: api
@@ -9,7 +9,6 @@ source:
   github: https://github.com/ColinGPT9/clips-kitty-editor
 platforms: [windows]
 runs: local
-setup: technical
 tags: [video-editor, timeline, captions, keyframes, vertical-video]
 added: 2026-11-23
-checked: 2026-11-23
+checked: 2026-12-21
