@@ -64,8 +64,6 @@ pipeline:
       idea: Builds, near-deaths and boss fights.
     - section: gaming/valorant
       idea: Clutches and aces.
-    - section: gaming/league-of-legends
-      idea: Team fights and objective steals.
     - section: gaming/rocket-league
       idea: Goals, saves and aerials.
     - section: sports/hockey
