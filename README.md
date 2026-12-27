@@ -29,6 +29,7 @@ The numbers measure different things and are never added together: Clips Kitty i
 - [Pipelines](#pipelines)
   - [General](#general)
   - [Gaming](#gaming)
+    - [League of Legends](#league-of-legends)
     - [Grand Theft Auto](#grand-theft-auto)
 - [Integrations](#integrations)
   - [Streaming](#streaming)
@@ -59,6 +60,10 @@ _Pipelines for any kind of video._
 
 ### Gaming
 
+#### League of Legends
+
+- [League of Legends Clips Kitty Plugin](https://github.com/ColinGPT9/League-of-Legends-Clips-Kitty-Plugin) - Finds multikills, team fights and other big moments in League of Legends videos by reading the score on the screen. Needs 720p or more with the score in view, and says so when it can't see it. Everything stays on your PC. Unofficial: not made or endorsed by Riot Games. `MIT` · ✓ Official
+
 #### Grand Theft Auto
 
 - [Grand Theft Auto 6 Clips Kitty Plugin](https://github.com/ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin) - An unofficial, independently developed GTA-style highlight pipeline. Finds explicit chase, crash, stunt, combat and reaction cues, plus source-grounded dialogue suggestions from the existing local model. Uses the host transcript, measured picture and sound changes and permitted viewer nominations. It does not recognize vehicles or police from pixels and has not been validated on GTA VI gameplay. Rendering stays in Clips Kitty. `MIT` · ✓ Official · ★ 72 on GitHub
@@ -88,7 +93,6 @@ Nothing is listed for these yet. Ideas for developers, not projects that exist:
 - **Pipelines › Marvel Rivals**: Team fights, multi-kills and ultimates.
 - **Pipelines › Minecraft**: Builds, near-deaths and boss fights.
 - **Pipelines › Valorant**: Clutches and aces.
-- **Pipelines › League of Legends**: Team fights and objective steals.
 - **Pipelines › Rocket League**: Goals, saves and aerials.
 - **Pipelines › Ice hockey**: Goals, saves and fights from NHL-style broadcasts.
 
